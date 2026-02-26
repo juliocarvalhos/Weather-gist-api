@@ -1,0 +1,7 @@
+{
+  "name": "São Paulo",
+  "sys": {"country": "BR"},
+  "main": {"temp": 34.2},
+  "weather": [{"description": "nublado"}],
+  "dt": 1702382400
+}
